@@ -1,0 +1,6 @@
+{
+  "name": "Piano Tuner",
+  "description": "A highly accurate, real-time piano tuner that listens to your microphone and guides you to perfect pitch.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
